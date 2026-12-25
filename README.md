@@ -1,6 +1,6 @@
 # Husky Builders homepage
 
-Draft homepage for Husky Builders: a 3D book that opens and turns its pages, with the full landing page below it. Plain HTML, CSS and JavaScript, so there is nothing to install or build.
+Draft homepage for Husky Builders. It opens on one house cut down the middle: the framed half leads to the school, the finished half to home services. Below that come the land question and the six steps, a 3D book that opens and turns its pages, finished homes, reviews, the story and contact. Plain HTML, CSS and JavaScript, so there is nothing to install or build.
 
 ## See it
 
@@ -24,6 +24,17 @@ Put a photo in the `images` folder with the exact name below. It replaces the gr
 | `google-listing.jpg` | Top of the phone in Reviews |
 | `crew.jpg` | Why the name is Husky |
 
+## Artwork
+
+These are drawn for this site. The house is a 3D illustration, not a home Husky Builders has built.
+
+| File name | Where it shows |
+|---|---|
+| `house-framing.webp`, `house-finished.webp` | Top of the page. Both show the same house from the same spot, so replace them as a pair |
+| `empty-lot.webp` | Behind the contact section |
+| `contours.svg` | Map lines behind the land question |
+| `ridges.svg` | Mountains behind the reviews |
+
 ## Before launch
 
 - [ ] Replace the Pig Latin placeholder text in `index.html` with the client's real wording
@@ -37,5 +48,5 @@ Put a photo in the `images` folder with the exact name below. It replaces the gr
 ## Files
 
 - `index.html`: the page and all its words
-- `css/style.css`: the look. Change `--accent` to change the main red
+- `css/style.css`: the look. Change `--accent` near the top to change the main red
 - `js/book.js`: page turning and the land question

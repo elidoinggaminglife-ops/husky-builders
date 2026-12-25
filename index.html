@@ -19,73 +19,169 @@
     <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
-    <div class="root" style="background: #f6f8f8; color: #16222b; font-size: 17px; line-height: 1.55">
-      <div style="position: relative; overflow: hidden; background: #16222b">
-        <svg
-          aria-hidden="true"
-          viewBox="0 0 1440 620"
-          preserveAspectRatio="xMidYMax slice"
-          style="position: absolute; left: 0; right: 0; bottom: 150px; width: 100%; height: 620px"
-        >
-          <rect width="1440" height="620" fill="#16222b"></rect>
-          <rect y="250" width="1440" height="370" fill="#1d2d38"></rect>
-          <g class="wide" fill="#dbe8ed">
-            <circle cx="120" cy="60" r="1.6"></circle>
-            <circle cx="310" cy="120" r="1.2"></circle>
-            <circle cx="470" cy="40" r="1.8"></circle>
-            <circle cx="640" cy="96" r="1.2"></circle>
-            <circle cx="820" cy="34" r="1.6"></circle>
-            <circle cx="1010" cy="80" r="1.3"></circle>
-            <circle cx="1180" cy="30" r="1.8"></circle>
-            <circle cx="1330" cy="110" r="1.4"></circle>
-            <circle cx="1400" cy="50" r="1.2"></circle>
-          </g>
-          <path
-            fill="#263a46"
-            d="M0 380 C120 330 190 250 270 220 C330 260 370 300 440 320 C540 250 600 190 690 150 C770 210 830 280 920 310 C1010 250 1090 180 1180 160 C1270 220 1360 300 1440 320 V620 H0Z"
-          ></path>
-          <path
-            fill="#3a5462"
-            d="M690 150 C720 172 745 196 770 222 C745 214 730 236 712 224 C694 244 672 218 640 232 C625 214 655 172 690 150Z M1180 160 C1212 182 1240 206 1262 230 C1236 222 1222 246 1200 230 C1180 250 1152 222 1122 236 C1112 214 1148 176 1180 160Z M270 220 C296 238 316 256 336 274 C312 268 300 288 280 274 C262 290 238 268 210 278 C216 254 244 230 270 220Z"
-          ></path>
-          <path
-            fill="#1b2b35"
-            d="M0 470 C160 420 320 440 480 470 C700 510 900 440 1120 430 C1260 424 1360 440 1440 460 V620 H0Z"
-          ></path>
-          <g fill="#13202a">
+    <div class="root" id="top">
+      <header class="bar">
+        <a class="logo" href="#top" aria-label="Husky Builders, back to top"
+          ><svg
+            aria-hidden="true"
+            viewBox="0 0 120 120"
+            width="40"
+            height="40"
+            style="display: block; flex: none"
+          >
             <path
-              d="M60 500 L86 410 L112 500Z M100 510 L132 392 L164 510Z M156 506 L178 430 L200 506Z M560 520 L584 440 L608 520Z M600 526 L630 418 L660 526Z M1190 506 L1216 412 L1242 506Z M1236 510 L1270 386 L1304 510Z M1296 512 L1320 420 L1344 512Z M1350 512 L1380 402 L1410 512Z"
+              fill="#ffffff"
+              d="M60 30 C53 28 47 28 42 30 L30 5 C20 16 15 32 16 48 C12 58 10 68 12 77 L20 79 L18 89 L28 89 L30 99 L40 99 C46 109 52 114 60 115 C68 114 74 109 80 99 L90 99 L92 89 L102 89 L100 79 L108 77 C110 68 108 58 104 48 C105 32 100 16 90 5 L78 30 C73 28 67 28 60 30Z"
             ></path>
-          </g>
-        </svg>
-        <svg
-          aria-hidden="true"
-          viewBox="0 0 1440 260"
-          preserveAspectRatio="none"
-          style="position: absolute; left: 0; bottom: 0; width: 100%; height: 260px"
+            <g>
+              <path fill="var(--ink)" d="M31 15 L39 32 C33 36 28 41 24 47 C22 35 25 24 31 15Z"></path>
+              <path
+                fill="var(--ink)"
+                d="M58 33 C46 31 33 38 26 50 C22 57 20 64 20 71 C27 66 33 66 38 70 C45 73 50 76 53 84 C55 75 57 66 58 56Z"
+              ></path>
+              <path fill="#ffffff" d="M36 54 C37 46 45 43 50 49 C50 54 43 56 36 54Z"></path>
+              <path fill="#b9d9e5" d="M33 63 C38 57 46 58 50 65 C45 69 38 68 33 63Z"></path>
+              <circle cx="42.5" cy="63" r="2.6" fill="#0c1d26"></circle>
+            </g>
+            <g transform="translate(120 0) scale(-1 1)">
+              <path fill="var(--ink)" d="M31 15 L39 32 C33 36 28 41 24 47 C22 35 25 24 31 15Z"></path>
+              <path
+                fill="var(--ink)"
+                d="M58 33 C46 31 33 38 26 50 C22 57 20 64 20 71 C27 66 33 66 38 70 C45 73 50 76 53 84 C55 75 57 66 58 56Z"
+              ></path>
+              <path fill="#ffffff" d="M36 54 C37 46 45 43 50 49 C50 54 43 56 36 54Z"></path>
+              <path fill="#b9d9e5" d="M33 63 C38 57 46 58 50 65 C45 69 38 68 33 63Z"></path>
+              <circle cx="42.5" cy="63" r="2.6" fill="#0c1d26"></circle>
+            </g>
+            <path fill="#0c1d26" d="M50 86 C54 82 66 82 70 86 C70 92 64 96 60 97 C56 96 50 92 50 86Z"></path>
+            <path
+              fill="none"
+              stroke="#0c1d26"
+              stroke-width="2"
+              stroke-linecap="round"
+              d="M60 97 V102 C57 107 51 107 48 103 M60 102 C63 107 69 107 72 103"
+            ></path></svg
+          ><span class="h">Husky Builders</span></a
         >
-          <path fill="#cddbe1" d="M0 60 C260 10 480 30 720 52 C960 74 1200 20 1440 40 V260 H0Z"></path>
-          <path fill="#f6f8f8" d="M0 96 C240 40 520 74 760 92 C1000 108 1240 60 1440 78 V260 H0Z"></path>
-        </svg>
+        <nav class="nav" aria-label="Main">
+          <a href="#land">Process</a><a href="#homes">Homes</a><a href="#reviews">Reviews</a
+          ><a href="#story">Our story</a>
+        </nav>
+        <a class="btn" href="#contact">Talk to JP</a>
+      </header>
 
-        <header
-          style="
-            position: relative;
-            display: flex;
-            flex-wrap: wrap;
-            align-items: center;
-            justify-content: space-between;
-            gap: 14px 28px;
-            padding: 20px max(24px, calc((100% - 1240px) / 2));
-            color: #ffffff;
-          "
-        >
-          <a href="#top" id="top" style="display: flex; align-items: center; gap: 12px; text-decoration: none"
+      <div class="hero dk">
+        <div class="lead">
+          <h1 class="h h1">We build your home from the land up.</h1>
+          <p class="p">
+            Uskyhay Uildersbay esignsday, uildsbay andway emodelsray omeshay acrossway Outhsay Arolinacay
+            andway Orthnay Arolinacay.
+          </p>
+          <a class="btn red" href="#land">Do you have land yet?</a>
+        </div>
+        <div class="split">
+          <section class="half" id="school">
+            <img
+              class="pic"
+              width="3840"
+              height="1640"
+              src="images/house-framing.webp"
+              alt="A house being built, with its wood framing still open"
+            />
+            <div class="cap">
+              <h2 class="h h3">The school</h2>
+              <p class="p">
+                Everyway objay ashay anway orderway. Etgay itway ongwray andway ouyay oday ethay orkway
+                icetway.
+              </p>
+              <a class="btn" href="#contact">Join the school waitlist</a>
+            </div>
+          </section>
+          <span class="plumb" aria-hidden="true"></span>
+          <section class="half" id="services">
+            <img
+              class="pic"
+              width="3840"
+              height="1640"
+              src="images/house-finished.webp"
+              alt="The same house finished and cut open: lit rooms, water lines, ducts and a sealed crawl space"
+            />
+            <div class="cap">
+              <h2 class="h h3">Home services</h2>
+              <p class="p">
+                Owhay etterbay otay ixfay away ousehay anthay omeonesay owhay ashay uiltbay oneway?
+              </p>
+              <a class="btn" href="#contact">Join the services waitlist</a>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <section class="land" id="land">
+        <img class="topo" src="images/contours.svg" alt="" />
+        <div class="ask">
+          <div>
+            <h2 class="h h2">First question: do you have land?</h2>
+            <div class="picks" role="group" aria-label="Do you have land?">
+              <button class="pick" aria-pressed="false" data-land="1">Still looking</button
+              ><button class="pick" aria-pressed="true" data-land="2">About to buy</button
+              ><button class="pick" aria-pressed="false" data-land="3">I own it</button>
+            </div>
+          </div>
+          <div class="lot" data-land="2">
+            <svg aria-hidden="true">
+              <rect class="edge" width="100%" height="100%"></rect>
+              <circle class="pin" cx="0" cy="0" r="6"></circle>
+              <circle class="pin" cx="100%" cy="0" r="6"></circle>
+              <circle class="pin" cx="0" cy="100%" r="6"></circle>
+              <circle class="pin" cx="100%" cy="100%" r="6"></circle></svg
             ><svg
+              class="flag"
+              aria-hidden="true"
+              viewBox="0 0 46 62"
+              style="width: 46px; height: 62px; inset: auto 34px 100% auto"
+            >
+              <path d="M3 62V2" stroke="#14212a" stroke-width="2"></path>
+              <path fill="var(--accent)" d="M4 3C14 0 22 9 44 5 40 14 41 20 44 28 24 31 15 22 4 26Z"></path>
+            </svg>
+            <div class="answer" aria-live="polite">
+              <div data-answer="1" hidden>
+                <p class="p">
+                  <strong>Ouyay areway away epstay earlyway, andway atthay isway inefay.</strong>Obodynay
+                  ancay ivegay ouyay anway onesthay icepray erpay aresquay ootfay ithoutway away iecepay ofway
+                  andlay underway itway. Indfay ethay andlay irstfay, enthay allcay usway eforebay ouyay
+                  ignsay.
+                </p>
+                <a class="btn ink" href="#school">Learn how to pick land</a>
+              </div>
+              <div data-answer="2">
+                <p class="p">
+                  <strong>Isthay isway ethay estbay imetay otay allcay.</strong>Eforebay ouyay oseclay, eway
+                  eckchay ethay oningzay, ethay utilitiesway andway atwhay ethay otlay illway eallyray etlay
+                  ouyay uildbay. Ifway itway isway ethay ongwray otlay, ouyay indfay outway ilewhay ouyay
+                  ancay illstay alkway awayway.
+                </p>
+                <a class="btn red" href="#contact">Get your land checked</a>
+              </div>
+              <div data-answer="3" hidden>
+                <p class="p">
+                  <strong>Oodgay, etlay usway esignday omethingsay orfay itway.</strong>Ingbray ethay
+                  addressway andway anyway urveysay ouyay avehay. Eway artstay ithway architectureway andway
+                  engineeringway, osay ouryay icepray omescay omfray ealray ansplay.
+                </p>
+                <a class="btn red" href="#contact">Start your design</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="track">
+          <div class="rail" aria-hidden="true"><i></i></div>
+          <div class="sled" aria-hidden="true">
+            <svg
               aria-hidden="true"
               viewBox="0 0 120 120"
-              width="44"
-              height="44"
+              width="46"
+              height="46"
               style="display: block; flex: none"
             >
               <path
@@ -93,158 +189,136 @@
                 d="M60 30 C53 28 47 28 42 30 L30 5 C20 16 15 32 16 48 C12 58 10 68 12 77 L20 79 L18 89 L28 89 L30 99 L40 99 C46 109 52 114 60 115 C68 114 74 109 80 99 L90 99 L92 89 L102 89 L100 79 L108 77 C110 68 108 58 104 48 C105 32 100 16 90 5 L78 30 C73 28 67 28 60 30Z"
               ></path>
               <g>
-                <path fill="#16222b" d="M31 15 L39 32 C33 36 28 41 24 47 C22 35 25 24 31 15Z"></path>
+                <path fill="var(--accent)" d="M31 15 L39 32 C33 36 28 41 24 47 C22 35 25 24 31 15Z"></path>
                 <path
-                  fill="#16222b"
+                  fill="var(--accent)"
                   d="M58 33 C46 31 33 38 26 50 C22 57 20 64 20 71 C27 66 33 66 38 70 C45 73 50 76 53 84 C55 75 57 66 58 56Z"
                 ></path>
                 <path fill="#ffffff" d="M36 54 C37 46 45 43 50 49 C50 54 43 56 36 54Z"></path>
-                <path fill="#b5d9e6" d="M33 63 C38 57 46 58 50 65 C45 69 38 68 33 63Z"></path>
-                <circle cx="42.5" cy="63" r="2.6" fill="#16222b"></circle>
+                <path fill="#b9d9e5" d="M33 63 C38 57 46 58 50 65 C45 69 38 68 33 63Z"></path>
+                <circle cx="42.5" cy="63" r="2.6" fill="#0c1d26"></circle>
               </g>
               <g transform="translate(120 0) scale(-1 1)">
-                <path fill="#16222b" d="M31 15 L39 32 C33 36 28 41 24 47 C22 35 25 24 31 15Z"></path>
+                <path fill="var(--accent)" d="M31 15 L39 32 C33 36 28 41 24 47 C22 35 25 24 31 15Z"></path>
                 <path
-                  fill="#16222b"
+                  fill="var(--accent)"
                   d="M58 33 C46 31 33 38 26 50 C22 57 20 64 20 71 C27 66 33 66 38 70 C45 73 50 76 53 84 C55 75 57 66 58 56Z"
                 ></path>
                 <path fill="#ffffff" d="M36 54 C37 46 45 43 50 49 C50 54 43 56 36 54Z"></path>
-                <path fill="#b5d9e6" d="M33 63 C38 57 46 58 50 65 C45 69 38 68 33 63Z"></path>
-                <circle cx="42.5" cy="63" r="2.6" fill="#16222b"></circle>
+                <path fill="#b9d9e5" d="M33 63 C38 57 46 58 50 65 C45 69 38 68 33 63Z"></path>
+                <circle cx="42.5" cy="63" r="2.6" fill="#0c1d26"></circle>
               </g>
               <path
-                fill="#16222b"
+                fill="#0c1d26"
                 d="M50 86 C54 82 66 82 70 86 C70 92 64 96 60 97 C56 96 50 92 50 86Z"
               ></path>
               <path
                 fill="none"
-                stroke="#16222b"
+                stroke="#0c1d26"
                 stroke-width="2"
                 stroke-linecap="round"
                 d="M60 97 V102 C57 107 51 107 48 103 M60 102 C63 107 69 107 72 103"
-              ></path></svg
-            ><span class="h" style="font-size: 20px">Husky Builders</span></a
-          >
-          <nav class="nav" style="display: flex; gap: 28px; font-size: 16px; font-weight: 600">
-            <a href="#land" style="text-decoration: none; padding: 10px 0">Process</a
-            ><a href="#homes" style="text-decoration: none; padding: 10px 0">Homes</a
-            ><a href="#reviews" style="text-decoration: none; padding: 10px 0">Reviews</a
-            ><a href="#story" style="text-decoration: none; padding: 10px 0">Our story</a>
-          </nav>
-          <a class="btn wide" href="#contact" style="background: #ffffff; color: #16222b">Talk to JP</a>
-        </header>
-
-        <div
-          style="position: relative; padding: 28px max(24px, calc((100% - 1240px) / 2)) 40px"
-          id="book-area"
-        >
-          <div class="stage" data-open="no">
-            <div
-              class="lead"
-              style="
-                display: flex;
-                flex-direction: column;
-                gap: 22px;
-                box-sizing: border-box;
-                padding-top: clamp(12px, 6cqw, 84px);
-                color: #ffffff;
-              "
-            >
-              <h1 class="h" style="margin: 0; font-size: clamp(34px, 4vw, 54px)">
-                We build your home from the land up.
-              </h1>
-              <p style="margin: 0; font-size: 19px; line-height: 1.5; max-width: 460px">
-                Uskyhay Uildersbay esignsday, uildsbay andway emodelsray omeshay acrossway Outhsay Arolinacay
-                andway Orthnay Arolinacay. Openway ethay ookbay otay eesay owhay itway orksway.
-              </p>
-              <div style="display: flex; flex-wrap: wrap; gap: 12px">
-                <button class="btn" data-go="next" style="background: var(--accent); color: #ffffff">
-                  Open the book</button
-                ><a class="btn" href="#land" style="background: #ffffff; color: #16222b"
-                  >Do you have land yet?</a
-                >
+              ></path>
+            </svg>
+          </div>
+          <ol class="steps">
+            <li class="step" data-step="1" data-on="no">
+              <span class="num">1</span>
+              <div>
+                <h3>Find the land</h3>
+                <p>Everythingway elseway ependsday onway itway: izesay, ayoutlay andway ostcay.</p>
               </div>
-            </div>
+            </li>
+            <li class="step" data-step="2" data-on="yes">
+              <span class="num">2</span>
+              <div>
+                <h3>Check it</h3>
+                <p>Oningzay, aterway, ewersay, asgay andway owerpay, eforebay ouyay oseclay.</p>
+              </div>
+            </li>
+            <li class="step" data-step="3" data-on="no">
+              <span class="num">3</span>
+              <div>
+                <h3>Design it</h3>
+                <p>Architectureway andway engineeringway, ithway ouryay uilderbay inway ethay oomray.</p>
+              </div>
+            </li>
+            <li class="step" data-step="4" data-on="no">
+              <span class="num">4</span>
+              <div>
+                <h3>Price it</h3>
+                <p>Away ealray umbernay, ecausebay itway omescay omfray ealray ansplay.</p>
+              </div>
+            </li>
+            <li class="step" data-step="5" data-on="no">
+              <span class="num">5</span>
+              <div>
+                <h3>Build it</h3>
+                <p>
+                  Oundationfay, amingfray, ystemssay, insulationway, ywalldray, imtray, abinetscay, aintpay,
+                  oorsflay.
+                </p>
+              </div>
+            </li>
+            <li class="step" data-step="6" data-on="no">
+              <span class="num">6</span>
+              <div>
+                <h3>Get the keys</h3>
+                <p>Eway alkway everyway oomray ithway ouyay eforebay eway allcay itway oneday.</p>
+              </div>
+            </li>
+            <li class="pre">
+              <strong>Steps 2 to 4 are preconstruction</strong
+              ><span
+                >Itway ashay itsway ownway ontractcay, [PRECONSTRUCTION PRICE]. Enwhay itway isway oneday
+                ouyay avehay ansplay andway away icepray, andway ouyay areway eefray otay omparecay
+                uildersbay.</span
+              >
+            </li>
+          </ol>
+        </div>
+      </section>
 
+      <section class="room dk" id="book">
+        <div class="gobo" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div id="book-area">
+          <div class="stage" data-open="no">
+            <div class="pitch">
+              <h2 class="h h2">The book on building a home</h2>
+              <p class="p" style="font-size: 19px">Openway ethay ookbay otay eesay owhay itway orksway.</p>
+              <button class="btn red" data-go="next">Open the book</button>
+            </div>
             <div class="shade" aria-hidden="true"></div>
             <div class="book" data-open="no">
-              <div class="board" style="background: var(--accent); border-radius: 0 8px 8px 0"></div>
+              <div class="board"></div>
               <div class="fore"></div>
               <div class="foot"></div>
               <div class="base">
                 <div class="pg txt">
-                  <h2 class="h" style="font-size: 38px; margin: 0">Services</h2>
-                  <p style="margin: 0; font-size: 17px; line-height: 1.45">
+                  <h3 class="h">Services</h3>
+                  <p class="p">
                     Ethay eoplepay owhay uildbay olewhay ouseshay, ownay ixingfay oursyay. Aunchinglay asway
                     itsway ownway ompanycay.
                   </p>
-                  <ul style="list-style: none; margin: 0; padding: 0">
-                    <li
-                      style="
-                        display: flex;
-                        flex-direction: column;
-                        padding: 10px 0;
-                        border-top: 1px solid #cfdadf;
-                      "
-                    >
-                      <strong style="font-size: 17px">Encapsulation and moisture</strong
-                      ><span class="more" style="font-size: 15px; color: #44565f"
-                        >Ydray, ealedsay awlcray acesspay</span
-                      >
+                  <ul>
+                    <li>
+                      <strong>Encapsulation and moisture</strong
+                      ><span class="more">Ydray, ealedsay awlcray acesspay</span>
                     </li>
-                    <li
-                      style="
-                        display: flex;
-                        flex-direction: column;
-                        padding: 10px 0;
-                        border-top: 1px solid #cfdadf;
-                      "
-                    >
-                      <strong style="font-size: 17px">Heating and air</strong
-                      ><span class="more" style="font-size: 15px; color: #44565f"
-                        >Epairsray andway ewnay ystemssay</span
-                      >
+                    <li>
+                      <strong>Heating and air</strong
+                      ><span class="more">Epairsray andway ewnay ystemssay</span>
                     </li>
-                    <li
-                      style="
-                        display: flex;
-                        flex-direction: column;
-                        padding: 10px 0;
-                        border-top: 1px solid #cfdadf;
-                      "
-                    >
-                      <strong style="font-size: 17px">Plumbing</strong
-                      ><span class="more" style="font-size: 15px; color: #44565f"
-                        >Omfray ethay eetstray otay ethay aptay</span
-                      >
+                    <li>
+                      <strong>Plumbing</strong
+                      ><span class="more">Omfray ethay eetstray otay ethay aptay</span>
                     </li>
-                    <li
-                      style="
-                        display: flex;
-                        flex-direction: column;
-                        padding: 10px 0;
-                        border-top: 1px solid #cfdadf;
-                      "
-                    >
-                      <strong style="font-size: 17px">Electrical</strong
-                      ><span class="more" style="font-size: 15px; color: #44565f"
-                        >Anelspay, iringway andway ixturesfay</span
-                      >
+                    <li>
+                      <strong>Electrical</strong
+                      ><span class="more">Anelspay, iringway andway ixturesfay</span>
                     </li>
                   </ul>
-                  <a
-                    class="btn"
-                    href="#services"
-                    data-page="5"
-                    tabindex="-1"
-                    style="
-                      background: var(--accent);
-                      color: #ffffff;
-                      align-self: flex-start;
-                      margin-top: auto;
-                    "
-                    >See home services</a
-                  >
+                  <a class="btn" href="#services" data-page="5" tabindex="-1">See home services</a>
                 </div>
                 <button class="tab f n3" data-on="no" data-go="5">Services</button>
               </div>
@@ -252,78 +326,30 @@
               <div class="leaf l4" data-turned="no">
                 <div class="face">
                   <div class="pg txt">
-                    <h2 class="h" style="font-size: 38px; margin: 0">Partner</h2>
-                    <p style="margin: 0; font-size: 17px; line-height: 1.45">
+                    <h3 class="h">Partner</h3>
+                    <p class="p">
                       Obodynay ashesway oneway andhay aloneway. Ifway ouyay ingbray omethingsay oodgay otay
                       ethay abletay, erethay isway away eatsay.
                     </p>
-                    <ul style="list-style: none; margin: 0; padding: 0">
-                      <li
-                        style="
-                          display: flex;
-                          flex-direction: column;
-                          padding: 10px 0;
-                          border-top: 1px solid #cfdadf;
-                        "
-                      >
-                        <strong style="font-size: 17px">Landowners</strong
-                        ><span class="more" style="font-size: 15px; color: #44565f"
-                          >Ouyay avehay ethay otlay, eway avehay ethay ewcray</span
-                        >
+                    <ul>
+                      <li>
+                        <strong>Landowners</strong
+                        ><span class="more">Ouyay avehay ethay otlay, eway avehay ethay ewcray</span>
                       </li>
-                      <li
-                        style="
-                          display: flex;
-                          flex-direction: column;
-                          padding: 10px 0;
-                          border-top: 1px solid #cfdadf;
-                        "
-                      >
-                        <strong style="font-size: 17px">Investors</strong
-                        ><span class="more" style="font-size: 15px; color: #44565f"
-                          >Omeshay eway uildbay otay ellsay</span
-                        >
+                      <li>
+                        <strong>Investors</strong><span class="more">Omeshay eway uildbay otay ellsay</span>
                       </li>
-                      <li
-                        style="
-                          display: flex;
-                          flex-direction: column;
-                          padding: 10px 0;
-                          border-top: 1px solid #cfdadf;
-                        "
-                      >
-                        <strong style="font-size: 17px">Trades</strong
-                        ><span class="more" style="font-size: 15px; color: #44565f"
-                          >Eadystay orkway, earclay edulesschay</span
-                        >
+                      <li>
+                        <strong>Trades</strong><span class="more">Eadystay orkway, earclay edulesschay</span>
                       </li>
-                      <li
-                        style="
-                          display: flex;
-                          flex-direction: column;
-                          padding: 10px 0;
-                          border-top: 1px solid #cfdadf;
-                        "
-                      >
-                        <strong style="font-size: 17px">Talent</strong
-                        ><span class="more" style="font-size: 15px; color: #44565f"
+                      <li>
+                        <strong>Talent</strong
+                        ><span class="more"
                           >Away illskay andway anway ideaway, utbay onay ackingbay etyay</span
                         >
                       </li>
                     </ul>
-                    <a
-                      class="btn"
-                      href="#contact"
-                      data-page="4"
-                      tabindex="-1"
-                      style="
-                        background: var(--accent);
-                        color: #ffffff;
-                        align-self: flex-start;
-                        margin-top: auto;
-                      "
-                      >Start a conversation</a
-                    >
+                    <a class="btn" href="#contact" data-page="4" tabindex="-1">Start a conversation</a>
                   </div>
                   <button class="tab f n2" data-on="no" data-go="4">Partner</button>
                 </div>
@@ -340,8 +366,8 @@
                         justify-content: center;
                         text-align: center;
                         padding: 20px;
-                        background: #b9cdd6;
-                        color: #2b3f4a;
+                        background: var(--tint1);
+                        color: #22363f;
                         font-size: 15px;
                         font-weight: 600;
                       "
@@ -361,78 +387,29 @@
               <div class="leaf l3" data-turned="no">
                 <div class="face">
                   <div class="pg txt">
-                    <h2 class="h" style="font-size: 38px; margin: 0">Learn</h2>
-                    <p style="margin: 0; font-size: 17px; line-height: 1.45">
+                    <h3 class="h">Learn</h3>
+                    <p class="p">
                       JP eachestay atwhay ostmay uildersbay eepkay otay emselvesthay. Itway isway ardhay
                       orkway, andway eway aysay osay upway ontfray.
                     </p>
-                    <ul style="list-style: none; margin: 0; padding: 0">
-                      <li
-                        style="
-                          display: flex;
-                          flex-direction: column;
-                          padding: 10px 0;
-                          border-top: 1px solid #cfdadf;
-                        "
-                      >
-                        <strong style="font-size: 17px">Get your license</strong
-                        ><span class="more" style="font-size: 15px; color: #44565f"
-                          >Atwhay ethay examway andway ethay oardbay expectway</span
-                        >
+                    <ul>
+                      <li>
+                        <strong>Get your license</strong
+                        ><span class="more">Atwhay ethay examway andway ethay oardbay expectway</span>
                       </li>
-                      <li
-                        style="
-                          display: flex;
-                          flex-direction: column;
-                          padding: 10px 0;
-                          border-top: 1px solid #cfdadf;
-                        "
-                      >
-                        <strong style="font-size: 17px">Run a job in the right order</strong
-                        ><span class="more" style="font-size: 15px; color: #44565f"
-                          >Osay obodynay aintspay away ousehay eethray imestay</span
-                        >
+                      <li>
+                        <strong>Run a job in the right order</strong
+                        ><span class="more">Osay obodynay aintspay away ousehay eethray imestay</span>
                       </li>
-                      <li
-                        style="
-                          display: flex;
-                          flex-direction: column;
-                          padding: 10px 0;
-                          border-top: 1px solid #cfdadf;
-                        "
-                      >
-                        <strong style="font-size: 17px">Develop your own deals</strong
-                        ><span class="more" style="font-size: 15px; color: #44565f"
-                          >Omfray uyingbay ethay otlay otay ellingsay ethay omehay</span
-                        >
+                      <li>
+                        <strong>Develop your own deals</strong
+                        ><span class="more">Omfray uyingbay ethay otlay otay ellingsay ethay omehay</span>
                       </li>
-                      <li
-                        style="
-                          display: flex;
-                          flex-direction: column;
-                          padding: 10px 0;
-                          border-top: 1px solid #cfdadf;
-                        "
-                      >
-                        <strong style="font-size: 17px">English y español</strong
-                        ><span class="more" style="font-size: 15px; color: #44565f"
-                          >Aughttay inway othbay</span
-                        >
+                      <li>
+                        <strong>English y español</strong><span class="more">Aughttay inway othbay</span>
                       </li>
                     </ul>
-                    <a
-                      class="btn"
-                      href="#school"
-                      data-page="3"
-                      tabindex="-1"
-                      style="
-                        background: var(--accent);
-                        color: #ffffff;
-                        align-self: flex-start;
-                        margin-top: auto;
-                      "
-                      >See the school</a
-                    >
+                    <a class="btn" href="#school" data-page="3" tabindex="-1">See the school</a>
                   </div>
                   <button class="tab f n1" data-on="no" data-go="3">Learn</button>
                 </div>
@@ -449,8 +426,8 @@
                         justify-content: center;
                         text-align: center;
                         padding: 20px;
-                        background: #c4d3da;
-                        color: #2b3f4a;
+                        background: var(--tint2);
+                        color: #22363f;
                         font-size: 15px;
                         font-weight: 600;
                       "
@@ -470,78 +447,30 @@
               <div class="leaf l2" data-turned="no">
                 <div class="face">
                   <div class="pg txt">
-                    <h2 class="h" style="font-size: 38px; margin: 0">Build</h2>
-                    <p style="margin: 0; font-size: 17px; line-height: 1.45">
+                    <h3 class="h">Build</h3>
+                    <p class="p">
                       Oneway eamtay omfray awray irtday otay ontfray oorday eyskay, etherwhay eway artstay
                       ithway ouryay andlay orway ouryay oldway ousehay.
                     </p>
-                    <ul style="list-style: none; margin: 0; padding: 0">
-                      <li
-                        style="
-                          display: flex;
-                          flex-direction: column;
-                          padding: 10px 0;
-                          border-top: 1px solid #cfdadf;
-                        "
-                      >
-                        <strong style="font-size: 17px">New homes</strong
-                        ><span class="more" style="font-size: 15px; color: #44565f"
-                          >Ourfay otay eightway onthsmay orfay ostmay</span
-                        >
+                    <ul>
+                      <li>
+                        <strong>New homes</strong
+                        ><span class="more">Ourfay otay eightway onthsmay orfay ostmay</span>
                       </li>
-                      <li
-                        style="
-                          display: flex;
-                          flex-direction: column;
-                          padding: 10px 0;
-                          border-top: 1px solid #cfdadf;
-                        "
-                      >
-                        <strong style="font-size: 17px">Full remodels</strong
-                        ><span class="more" style="font-size: 15px; color: #44565f"
-                          >Aboutway eethray onthsmay, ownday otay ethay udsstay</span
-                        >
+                      <li>
+                        <strong>Full remodels</strong
+                        ><span class="more">Aboutway eethray onthsmay, ownday otay ethay udsstay</span>
                       </li>
-                      <li
-                        style="
-                          display: flex;
-                          flex-direction: column;
-                          padding: 10px 0;
-                          border-top: 1px solid #cfdadf;
-                        "
-                      >
-                        <strong style="font-size: 17px">Homes for sale</strong
-                        ><span class="more" style="font-size: 15px; color: #44565f"
-                          >Uiltbay ybay usway onway andlay eway ickedpay</span
-                        >
+                      <li>
+                        <strong>Homes for sale</strong
+                        ><span class="more">Uiltbay ybay usway onway andlay eway ickedpay</span>
                       </li>
-                      <li
-                        style="
-                          display: flex;
-                          flex-direction: column;
-                          padding: 10px 0;
-                          border-top: 1px solid #cfdadf;
-                        "
-                      >
-                        <strong style="font-size: 17px">Design and planning</strong
-                        ><span class="more" style="font-size: 15px; color: #44565f"
-                          >Eforebay ouyay ommitcay otay away uildbay</span
-                        >
+                      <li>
+                        <strong>Design and planning</strong
+                        ><span class="more">Eforebay ouyay ommitcay otay away uildbay</span>
                       </li>
                     </ul>
-                    <a
-                      class="btn"
-                      href="#land"
-                      data-page="2"
-                      tabindex="-1"
-                      style="
-                        background: var(--accent);
-                        color: #ffffff;
-                        align-self: flex-start;
-                        margin-top: auto;
-                      "
-                      >See the process</a
-                    >
+                    <a class="btn" href="#land" data-page="2" tabindex="-1">See the process</a>
                   </div>
                   <button class="tab f n0" data-on="no" data-go="2">Build</button>
                 </div>
@@ -558,8 +487,8 @@
                         justify-content: center;
                         text-align: center;
                         padding: 20px;
-                        background: #b9cdd6;
-                        color: #2b3f4a;
+                        background: var(--tint1);
+                        color: #22363f;
                         font-size: 15px;
                         font-weight: 600;
                       "
@@ -579,15 +508,13 @@
               <div class="leaf l1" data-turned="no">
                 <div class="face">
                   <div class="pg txt">
-                    <h2 class="h" style="font-size: 34px; margin: 0">What brought you here?</h2>
-                    <ul style="list-style: none; margin: auto 0; padding: 0">
-                      <li style="border-top: 1px solid #cfdadf">
+                    <h3 class="h" style="font-size: 33px">What brought you here?</h3>
+                    <ul class="rows">
+                      <li>
                         <button class="row" data-page="1" tabindex="-1" data-go="2">
-                          <span style="display: flex; flex-direction: column; gap: 2px"
-                            ><strong style="font-size: 21px">Build a home</strong
-                            ><span style="font-size: 15px; color: #44565f"
-                              >Ewnay omeshay, emodelsray andway esignday</span
-                            ></span
+                          <span
+                            ><strong>Build a home</strong
+                            ><span>Ewnay omeshay, emodelsray andway esignday</span></span
                           ><svg
                             aria-hidden="true"
                             width="22"
@@ -603,11 +530,9 @@
                           </svg>
                         </button>
                       </li>
-                      <li style="border-top: 1px solid #cfdadf">
+                      <li>
                         <button class="row" data-page="1" tabindex="-1" data-go="3">
-                          <span style="display: flex; flex-direction: column; gap: 2px"
-                            ><strong style="font-size: 21px">Learn the trade</strong
-                            ><span style="font-size: 15px; color: #44565f">Ethay Uskyhay oolschay</span></span
+                          <span><strong>Learn the trade</strong><span>Ethay Uskyhay oolschay</span></span
                           ><svg
                             aria-hidden="true"
                             width="22"
@@ -623,13 +548,11 @@
                           </svg>
                         </button>
                       </li>
-                      <li style="border-top: 1px solid #cfdadf">
+                      <li>
                         <button class="row" data-page="1" tabindex="-1" data-go="4">
-                          <span style="display: flex; flex-direction: column; gap: 2px"
-                            ><strong style="font-size: 21px">Partner with us</strong
-                            ><span style="font-size: 15px; color: #44565f"
-                              >Andlay, oneymay, adestray andway alenttay</span
-                            ></span
+                          <span
+                            ><strong>Partner with us</strong
+                            ><span>Andlay, oneymay, adestray andway alenttay</span></span
                           ><svg
                             aria-hidden="true"
                             width="22"
@@ -645,13 +568,9 @@
                           </svg>
                         </button>
                       </li>
-                      <li style="border-top: 1px solid #cfdadf">
+                      <li>
                         <button class="row" data-page="1" tabindex="-1" data-go="5">
-                          <span style="display: flex; flex-direction: column; gap: 2px"
-                            ><strong style="font-size: 21px">Fix what you have</strong
-                            ><span style="font-size: 15px; color: #44565f"
-                              >Uskyhay omehay ervicessay</span
-                            ></span
+                          <span><strong>Fix what you have</strong><span>Uskyhay omehay ervicessay</span></span
                           ><svg
                             aria-hidden="true"
                             width="22"
@@ -683,8 +602,8 @@
                         justify-content: center;
                         text-align: center;
                         padding: 20px;
-                        background: #c4d3da;
-                        color: #2b3f4a;
+                        background: var(--tint2);
+                        color: #22363f;
                         font-size: 15px;
                         font-weight: 600;
                       "
@@ -703,144 +622,86 @@
               <div class="leaf l0" data-turned="no">
                 <div class="face">
                   <button
+                    class="cover"
                     data-page="0"
                     tabindex="0"
                     data-go="next"
                     aria-label="Open the Husky Builders book"
-                    style="
-                      position: absolute;
-                      inset: 0;
-                      width: 100%;
-                      height: 100%;
-                      border: 0;
-                      border-radius: 0 8px 8px 0;
-                      background: var(--accent);
-                      color: #ffffff;
-                      padding: 0;
-                    "
                   >
                     <span
-                      aria-hidden="true"
-                      style="
-                        position: absolute;
-                        inset: 0;
-                        border-radius: 0 8px 8px 0;
-                        background:
-                          linear-gradient(
-                            to right,
-                            rgba(0, 0, 0, 0.34) 0 12px,
-                            rgba(255, 255, 255, 0.14) 12px 15px,
-                            rgba(0, 0, 0, 0.2) 15px 22px,
-                            transparent 40px
-                          ),
-                          repeating-linear-gradient(
-                            0deg,
-                            rgba(255, 255, 255, 0.045) 0 1px,
-                            transparent 1px 3px
-                          ),
-                          repeating-linear-gradient(90deg, rgba(0, 0, 0, 0.06) 0 1px, transparent 1px 3px);
-                      "
-                    ></span
-                    ><span
-                      aria-hidden="true"
-                      style="
-                        position: absolute;
-                        inset: 26px 26px 26px 48px;
-                        border: 2px solid rgba(255, 255, 255, 0.75);
-                        border-radius: 4px;
-                      "
-                    ></span
-                    ><span
-                      style="
-                        position: absolute;
-                        inset: 44px 44px 44px 66px;
-                        display: flex;
-                        flex-direction: column;
-                        align-items: center;
-                        justify-content: space-evenly;
-                        gap: 12px;
-                      "
-                      ><span
-                        style="
-                          width: 44%;
-                          max-width: 230px;
-                          min-width: 120px;
-                          display: flex;
-                          justify-content: center;
-                        "
-                        ><svg
-                          aria-hidden="true"
-                          viewBox="0 0 120 120"
-                          width="100%"
-                          style="display: block; flex: none"
-                        >
+                      ><svg
+                        aria-hidden="true"
+                        viewBox="0 0 120 120"
+                        width="190"
+                        height="190"
+                        style="display: block; flex: none"
+                      >
+                        <path
+                          fill="#ffffff"
+                          d="M60 30 C53 28 47 28 42 30 L30 5 C20 16 15 32 16 48 C12 58 10 68 12 77 L20 79 L18 89 L28 89 L30 99 L40 99 C46 109 52 114 60 115 C68 114 74 109 80 99 L90 99 L92 89 L102 89 L100 79 L108 77 C110 68 108 58 104 48 C105 32 100 16 90 5 L78 30 C73 28 67 28 60 30Z"
+                        ></path>
+                        <g>
                           <path
-                            fill="#ffffff"
-                            d="M60 30 C53 28 47 28 42 30 L30 5 C20 16 15 32 16 48 C12 58 10 68 12 77 L20 79 L18 89 L28 89 L30 99 L40 99 C46 109 52 114 60 115 C68 114 74 109 80 99 L90 99 L92 89 L102 89 L100 79 L108 77 C110 68 108 58 104 48 C105 32 100 16 90 5 L78 30 C73 28 67 28 60 30Z"
-                          ></path>
-                          <g>
-                            <path
-                              fill="var(--accent)"
-                              d="M31 15 L39 32 C33 36 28 41 24 47 C22 35 25 24 31 15Z"
-                            ></path>
-                            <path
-                              fill="var(--accent)"
-                              d="M58 33 C46 31 33 38 26 50 C22 57 20 64 20 71 C27 66 33 66 38 70 C45 73 50 76 53 84 C55 75 57 66 58 56Z"
-                            ></path>
-                            <path fill="#ffffff" d="M36 54 C37 46 45 43 50 49 C50 54 43 56 36 54Z"></path>
-                            <path fill="#b5d9e6" d="M33 63 C38 57 46 58 50 65 C45 69 38 68 33 63Z"></path>
-                            <circle cx="42.5" cy="63" r="2.6" fill="#16222b"></circle>
-                          </g>
-                          <g transform="translate(120 0) scale(-1 1)">
-                            <path
-                              fill="var(--accent)"
-                              d="M31 15 L39 32 C33 36 28 41 24 47 C22 35 25 24 31 15Z"
-                            ></path>
-                            <path
-                              fill="var(--accent)"
-                              d="M58 33 C46 31 33 38 26 50 C22 57 20 64 20 71 C27 66 33 66 38 70 C45 73 50 76 53 84 C55 75 57 66 58 56Z"
-                            ></path>
-                            <path fill="#ffffff" d="M36 54 C37 46 45 43 50 49 C50 54 43 56 36 54Z"></path>
-                            <path fill="#b5d9e6" d="M33 63 C38 57 46 58 50 65 C45 69 38 68 33 63Z"></path>
-                            <circle cx="42.5" cy="63" r="2.6" fill="#16222b"></circle>
-                          </g>
-                          <path
-                            fill="#16222b"
-                            d="M50 86 C54 82 66 82 70 86 C70 92 64 96 60 97 C56 96 50 92 50 86Z"
+                            fill="var(--accent)"
+                            d="M31 15 L39 32 C33 36 28 41 24 47 C22 35 25 24 31 15Z"
                           ></path>
                           <path
-                            fill="none"
-                            stroke="#16222b"
-                            stroke-width="2"
-                            stroke-linecap="round"
-                            d="M60 97 V102 C57 107 51 107 48 103 M60 102 C63 107 69 107 72 103"
-                          ></path></svg></span
-                      ><span class="h" style="font-size: clamp(32px, 3.6vw, 50px); text-align: center"
-                        >Husky Builders</span
-                      ><span style="font-size: 18px; font-weight: 600; text-align: center; text-wrap: balance"
+                            fill="var(--accent)"
+                            d="M58 33 C46 31 33 38 26 50 C22 57 20 64 20 71 C27 66 33 66 38 70 C45 73 50 76 53 84 C55 75 57 66 58 56Z"
+                          ></path>
+                          <path fill="#ffffff" d="M36 54 C37 46 45 43 50 49 C50 54 43 56 36 54Z"></path>
+                          <path fill="#b9d9e5" d="M33 63 C38 57 46 58 50 65 C45 69 38 68 33 63Z"></path>
+                          <circle cx="42.5" cy="63" r="2.6" fill="#0c1d26"></circle>
+                        </g>
+                        <g transform="translate(120 0) scale(-1 1)">
+                          <path
+                            fill="var(--accent)"
+                            d="M31 15 L39 32 C33 36 28 41 24 47 C22 35 25 24 31 15Z"
+                          ></path>
+                          <path
+                            fill="var(--accent)"
+                            d="M58 33 C46 31 33 38 26 50 C22 57 20 64 20 71 C27 66 33 66 38 70 C45 73 50 76 53 84 C55 75 57 66 58 56Z"
+                          ></path>
+                          <path fill="#ffffff" d="M36 54 C37 46 45 43 50 49 C50 54 43 56 36 54Z"></path>
+                          <path fill="#b9d9e5" d="M33 63 C38 57 46 58 50 65 C45 69 38 68 33 63Z"></path>
+                          <circle cx="42.5" cy="63" r="2.6" fill="#0c1d26"></circle>
+                        </g>
+                        <path
+                          fill="#0c1d26"
+                          d="M50 86 C54 82 66 82 70 86 C70 92 64 96 60 97 C56 96 50 92 50 86Z"
+                        ></path>
+                        <path
+                          fill="none"
+                          stroke="#0c1d26"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          d="M60 97 V102 C57 107 51 107 48 103 M60 102 C63 107 69 107 72 103"
+                        ></path></svg
+                      ><span class="h foil" style="font-size: clamp(32px, 3.5cqw, 48px)">Husky Builders</span
+                      ><span class="foil" style="font-size: 18px; font-weight: 600"
                         >Ethay ookbay onway uildingbay away omehay</span
                       ></span
                     >
                   </button>
                 </div>
                 <div class="face back" style="background: var(--accent); border-radius: 8px 0 0 8px">
-                  <div class="pg in" style="display: flex; flex-direction: column">
+                  <div class="pg in">
                     <div style="flex: 1 1 0; min-height: 0; position: relative">
                       <div
                         class="photo"
                         style="
-                          position: absolute;
-                          inset: 0;
                           width: 100%;
                           height: 100%;
+                          position: absolute;
+                          inset: 0;
                           box-sizing: border-box;
                           display: flex;
                           align-items: center;
                           justify-content: center;
                           text-align: center;
                           padding: 20px;
-                          background: #c4d3da;
-                          color: #2b3f4a;
+                          background: var(--tint2);
+                          color: #22363f;
                           font-size: 15px;
                           font-weight: 600;
                         "
@@ -853,51 +714,19 @@
                         />
                       </div>
                     </div>
-                    <div
-                      style="
-                        padding: 26px 44px 30px 34px;
-                        background: #16222b;
-                        color: #ffffff;
-                        display: flex;
-                        flex-direction: column;
-                        gap: 10px;
-                      "
-                    >
-                      <p class="h" style="margin: 0; font-size: 24px; line-height: 1.15">
+                    <div class="dk" style="padding: 28px 44px 32px 36px; background: #0c1d26">
+                      <p class="h" style="font-size: 24px; line-height: 1.2">
                         A husky is not the biggest dog, but it will outwork anybody.
                       </p>
-                      <p style="margin: 0; font-size: 16px">JP, Husky Builders</p>
+                      <p style="margin: 12px 0 0; font-size: 16px; color: #c9d8df">JP, Husky Builders</p>
                     </div>
                   </div>
                 </div>
               </div>
             </div>
           </div>
-
-          <div
-            style="
-              position: relative;
-              display: flex;
-              align-items: center;
-              justify-content: center;
-              gap: 18px;
-              margin-top: 34px;
-            "
-          >
-            <button
-              class="btn"
-              aria-label="Previous page"
-              disabled
-              data-go="prev"
-              style="
-                width: 52px;
-                height: 52px;
-                padding: 0;
-                border-radius: 50%;
-                background: #16222b;
-                color: #ffffff;
-              "
-            >
+          <div class="turn">
+            <button class="btn" aria-label="Previous page" disabled data-go="prev">
               <svg
                 aria-hidden="true"
                 width="22"
@@ -905,33 +734,15 @@
                 viewBox="0 0 24 24"
                 fill="none"
                 stroke="currentColor"
-                stroke-width="2.5"
+                stroke-width="2"
                 stroke-linecap="round"
                 stroke-linejoin="round"
               >
                 <path d="M19 12H5M11 6l-6 6 6 6"></path>
               </svg>
             </button>
-            <p
-              id="page-name"
-              aria-live="polite"
-              style="margin: 0; min-width: 170px; text-align: center; font-weight: 700"
-            >
-              Turn the page
-            </p>
-            <button
-              class="btn"
-              aria-label="Next page"
-              data-go="next"
-              style="
-                width: 52px;
-                height: 52px;
-                padding: 0;
-                border-radius: 50%;
-                background: #16222b;
-                color: #ffffff;
-              "
-            >
+            <p id="page-name" aria-live="polite">Turn the page</p>
+            <button class="btn" aria-label="Next page" data-go="next">
               <svg
                 aria-hidden="true"
                 width="22"
@@ -939,7 +750,7 @@
                 viewBox="0 0 24 24"
                 fill="none"
                 stroke="currentColor"
-                stroke-width="2.5"
+                stroke-width="2"
                 stroke-linecap="round"
                 stroke-linejoin="round"
               >
@@ -948,547 +759,149 @@
             </button>
           </div>
         </div>
-      </div>
+      </section>
 
-      <section
-        id="land"
-        style="
-          padding: 92px max(24px, calc((100% - 1160px) / 2));
-          padding-top: 56px;
-          display: flex;
-          flex-direction: column;
-          gap: 44px;
-        "
-      >
-        <div style="display: flex; flex-direction: column; gap: 24px">
-          <h2 class="h" style="margin: 0; font-size: clamp(32px, 4vw, 48px)">
-            First question: do you have land?
-          </h2>
-          <div style="display: flex; flex-wrap: wrap; gap: 12px">
-            <button class="pick" aria-pressed="false" data-land="1">Still looking</button
-            ><button class="pick" aria-pressed="true" data-land="2">About to buy</button
-            ><button class="pick" aria-pressed="false" data-land="3">I own it</button>
-          </div>
-          <div
-            aria-live="polite"
-            style="
-              min-height: 150px;
-              display: flex;
-              flex-direction: column;
-              align-items: flex-start;
-              gap: 14px;
-              max-width: 720px;
-            "
-          >
-            <div class="answer" data-answer="1" hidden>
-              <p style="margin: 0; font-size: 21px; line-height: 1.45">
-                <strong>Ouyay areway away epstay earlyway, andway atthay isway inefay.</strong> Obodynay ancay
-                ivegay ouyay anway onesthay icepray erpay aresquay ootfay ithoutway away iecepay ofway andlay
-                underway itway. Indfay ethay andlay irstfay, enthay allcay usway eforebay ouyay ignsay.
-              </p>
-              <a class="btn" href="#school" style="background: #16222b; color: #ffffff"
-                >Learn how to pick land</a
-              >
-            </div>
-            <div class="answer" data-answer="2">
-              <p style="margin: 0; font-size: 21px; line-height: 1.45">
-                <strong>Isthay isway ethay estbay imetay otay allcay.</strong> Eforebay ouyay oseclay, eway
-                eckchay ethay oningzay, ethay utilitiesway andway atwhay ethay otlay illway eallyray etlay
-                ouyay uildbay. Ifway itway isway ethay ongwray otlay, ouyay indfay outway ilewhay ouyay ancay
-                illstay alkway awayway.
-              </p>
-              <a class="btn" href="#contact" style="background: var(--accent); color: #ffffff"
-                >Get your land checked</a
-              >
-            </div>
-            <div class="answer" data-answer="3" hidden>
-              <p style="margin: 0; font-size: 21px; line-height: 1.45">
-                <strong>Oodgay, etlay usway esignday omethingsay orfay itway.</strong> Ingbray ethay
-                addressway andway anyway urveysay ouyay avehay. Eway artstay ithway architectureway andway
-                engineeringway, osay ouryay icepray omescay omfray ealray ansplay.
-              </p>
-              <a class="btn" href="#contact" style="background: var(--accent); color: #ffffff"
-                >Start your design</a
-              >
-            </div>
-          </div>
-        </div>
-        <div style="position: relative">
-          <svg
-            class="wide"
-            aria-hidden="true"
-            viewBox="0 0 1160 44"
-            preserveAspectRatio="none"
-            style="position: absolute; left: 0; top: 0; width: 100%; height: 44px"
-          >
-            <path fill="none" stroke="#a9bec8" stroke-width="3" d="M0 17 H1160 M0 27 H1160"></path>
-          </svg>
-          <div
-            class="sled wide"
-            aria-hidden="true"
-            style="
-              width: 64px;
-              height: 64px;
-              border-radius: 50%;
-              background: var(--accent);
-              display: flex;
-              align-items: center;
-              justify-content: center;
-              z-index: 1;
-            "
-          >
-            <svg
-              aria-hidden="true"
-              viewBox="0 0 120 120"
-              width="46"
-              height="46"
-              style="display: block; flex: none"
-            >
-              <path
-                fill="#ffffff"
-                d="M60 30 C53 28 47 28 42 30 L30 5 C20 16 15 32 16 48 C12 58 10 68 12 77 L20 79 L18 89 L28 89 L30 99 L40 99 C46 109 52 114 60 115 C68 114 74 109 80 99 L90 99 L92 89 L102 89 L100 79 L108 77 C110 68 108 58 104 48 C105 32 100 16 90 5 L78 30 C73 28 67 28 60 30Z"
-              ></path>
-              <g>
-                <path fill="var(--accent)" d="M31 15 L39 32 C33 36 28 41 24 47 C22 35 25 24 31 15Z"></path>
-                <path
-                  fill="var(--accent)"
-                  d="M58 33 C46 31 33 38 26 50 C22 57 20 64 20 71 C27 66 33 66 38 70 C45 73 50 76 53 84 C55 75 57 66 58 56Z"
-                ></path>
-                <path fill="#ffffff" d="M36 54 C37 46 45 43 50 49 C50 54 43 56 36 54Z"></path>
-                <path fill="#b5d9e6" d="M33 63 C38 57 46 58 50 65 C45 69 38 68 33 63Z"></path>
-                <circle cx="42.5" cy="63" r="2.6" fill="#16222b"></circle>
-              </g>
-              <g transform="translate(120 0) scale(-1 1)">
-                <path fill="var(--accent)" d="M31 15 L39 32 C33 36 28 41 24 47 C22 35 25 24 31 15Z"></path>
-                <path
-                  fill="var(--accent)"
-                  d="M58 33 C46 31 33 38 26 50 C22 57 20 64 20 71 C27 66 33 66 38 70 C45 73 50 76 53 84 C55 75 57 66 58 56Z"
-                ></path>
-                <path fill="#ffffff" d="M36 54 C37 46 45 43 50 49 C50 54 43 56 36 54Z"></path>
-                <path fill="#b5d9e6" d="M33 63 C38 57 46 58 50 65 C45 69 38 68 33 63Z"></path>
-                <circle cx="42.5" cy="63" r="2.6" fill="#16222b"></circle>
-              </g>
-              <path
-                fill="#16222b"
-                d="M50 86 C54 82 66 82 70 86 C70 92 64 96 60 97 C56 96 50 92 50 86Z"
-              ></path>
-              <path
-                fill="none"
-                stroke="#16222b"
-                stroke-width="2"
-                stroke-linecap="round"
-                d="M60 97 V102 C57 107 51 107 48 103 M60 102 C63 107 69 107 72 103"
-              ></path>
-            </svg>
-          </div>
-          <ol class="steps" style="position: relative">
-            <li class="step" data-step="1" data-on="no">
-              <span class="num">1</span>
-              <div style="display: flex; flex-direction: column; gap: 6px">
-                <h3 style="margin: 0; font-size: 19px; line-height: 1.2">Find the land</h3>
-                <p style="margin: 0; font-size: 15px; line-height: 1.5; color: #44565f">
-                  Everythingway elseway ependsday onway itway: izesay, ayoutlay andway ostcay.
-                </p>
-              </div>
-            </li>
-            <li class="step" data-step="2" data-on="yes">
-              <span class="num">2</span>
-              <div style="display: flex; flex-direction: column; gap: 6px">
-                <h3 style="margin: 0; font-size: 19px; line-height: 1.2">Check it</h3>
-                <p style="margin: 0; font-size: 15px; line-height: 1.5; color: #44565f">
-                  Oningzay, aterway, ewersay, asgay andway owerpay, eforebay ouyay oseclay.
-                </p>
-              </div>
-            </li>
-            <li class="step" data-step="3" data-on="no">
-              <span class="num">3</span>
-              <div style="display: flex; flex-direction: column; gap: 6px">
-                <h3 style="margin: 0; font-size: 19px; line-height: 1.2">Design it</h3>
-                <p style="margin: 0; font-size: 15px; line-height: 1.5; color: #44565f">
-                  Architectureway andway engineeringway, ithway ouryay uilderbay inway ethay oomray.
-                </p>
-              </div>
-            </li>
-            <li class="step" data-step="4" data-on="no">
-              <span class="num">4</span>
-              <div style="display: flex; flex-direction: column; gap: 6px">
-                <h3 style="margin: 0; font-size: 19px; line-height: 1.2">Price it</h3>
-                <p style="margin: 0; font-size: 15px; line-height: 1.5; color: #44565f">
-                  Away ealray umbernay, ecausebay itway omescay omfray ealray ansplay.
-                </p>
-              </div>
-            </li>
-            <li class="step" data-step="5" data-on="no">
-              <span class="num">5</span>
-              <div style="display: flex; flex-direction: column; gap: 6px">
-                <h3 style="margin: 0; font-size: 19px; line-height: 1.2">Build it</h3>
-                <p style="margin: 0; font-size: 15px; line-height: 1.5; color: #44565f">
-                  Oundationfay, amingfray, ystemssay, insulationway, ywalldray, imtray, abinetscay, aintpay,
-                  oorsflay.
-                </p>
-              </div>
-            </li>
-            <li class="step" data-step="6" data-on="no">
-              <span class="num">6</span>
-              <div style="display: flex; flex-direction: column; gap: 6px">
-                <h3 style="margin: 0; font-size: 19px; line-height: 1.2">Get the keys</h3>
-                <p style="margin: 0; font-size: 15px; line-height: 1.5; color: #44565f">
-                  Eway alkway everyway oomray ithway ouyay eforebay eway allcay itway oneday.
-                </p>
-              </div>
-            </li>
-            <li
-              class="pre"
+      <section class="homes" id="homes">
+        <h2 class="h h2">Homes we have finished</h2>
+        <div class="grid">
+          <div class="g1">
+            <div
+              class="photo"
               style="
-                grid-column: 2 / span 3;
-                background: #16222b;
-                color: #ffffff;
-                border-radius: 4px;
-                padding: 22px 24px;
+                width: 100%;
+                height: 100%;
+                box-sizing: border-box;
                 display: flex;
-                flex-direction: column;
-                gap: 6px;
+                align-items: center;
+                justify-content: center;
+                text-align: center;
+                padding: 20px;
+                background: var(--tint1);
+                color: #22363f;
+                font-size: 15px;
+                font-weight: 600;
               "
             >
-              <strong style="font-size: 19px">Steps 2 to 4 are preconstruction</strong
-              ><span style="font-size: 16px; line-height: 1.5"
-                >Itway ashay itsway ownway ontractcay, [PRECONSTRUCTION PRICE]. Enwhay itway isway oneday
-                ouyay avehay ansplay andway away icepray, andway ouyay areway eefray otay omparecay
-                uildersbay.</span
+              <span>Photo: best finished home, front</span
+              ><img src="images/home-front.jpg" alt="Front of a finished home" onerror="this.remove()" />
+            </div>
+          </div>
+          <div class="g2">
+            <div
+              class="photo"
+              style="
+                width: 100%;
+                height: 100%;
+                box-sizing: border-box;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                text-align: center;
+                padding: 20px;
+                background: var(--tint2);
+                color: #22363f;
+                font-size: 15px;
+                font-weight: 600;
+              "
+            >
+              <span>Photo: kitchen</span
+              ><img src="images/kitchen.jpg" alt="A finished kitchen" onerror="this.remove()" />
+            </div>
+          </div>
+          <div class="g2">
+            <div
+              class="photo"
+              style="
+                width: 100%;
+                height: 100%;
+                box-sizing: border-box;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                text-align: center;
+                padding: 20px;
+                background: var(--tint2);
+                color: #22363f;
+                font-size: 15px;
+                font-weight: 600;
+              "
+            >
+              <span>Photo: living room</span
+              ><img src="images/living-room.jpg" alt="A finished living room" onerror="this.remove()" />
+            </div>
+          </div>
+          <div class="pair">
+            <div>
+              <div
+                class="photo"
+                style="
+                  width: 100%;
+                  height: 100%;
+                  box-sizing: border-box;
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                  text-align: center;
+                  padding: 20px;
+                  background: var(--tint2);
+                  color: #22363f;
+                  font-size: 15px;
+                  font-weight: 600;
+                "
               >
-            </li>
-          </ol>
-        </div>
-      </section>
-
-      <div class="split">
-        <section
-          id="school"
-          style="background: var(--accent); color: #ffffff; display: flex; flex-direction: column"
-        >
-          <svg
-            role="img"
-            aria-label="A wall peeled back in layers: framing, wiring, insulation, drywall and paint"
-            viewBox="0 0 640 320"
-            preserveAspectRatio="xMidYMid slice"
-            class="art"
-            style="width: 100%; display: block"
-          >
-            <rect width="640" height="320" fill="#5e1710"></rect>
-            <g fill="#e0b98a">
-              <rect x="0" y="0" width="640" height="22"></rect>
-              <rect x="0" y="236" width="640" height="24"></rect>
-              <rect x="12" y="22" width="20" height="214"></rect>
-              <rect x="98" y="22" width="20" height="214"></rect>
-              <rect x="184" y="22" width="20" height="214"></rect>
-              <rect x="244" y="22" width="16" height="214"></rect>
-            </g>
-            <g fill="#b98f60">
-              <rect x="28" y="22" width="4" height="214"></rect>
-              <rect x="114" y="22" width="4" height="214"></rect>
-              <rect x="200" y="22" width="4" height="214"></rect>
-            </g>
-            <path fill="none" stroke="#ffffff" stroke-width="5" d="M128 60 H226 V150"></path>
-            <rect x="212" y="146" width="28" height="40" rx="3" fill="#b5d9e6"></rect>
-            <rect x="260" y="22" width="122" height="214" fill="#f0a9a0"></rect>
-            <path
-              fill="none"
-              stroke="#d98379"
-              stroke-width="4"
-              d="M260 50 q15 12 30 0 t30 0 t30 0 t32 0 M260 92 q15 12 30 0 t30 0 t30 0 t32 0 M260 134 q15 12 30 0 t30 0 t30 0 t32 0 M260 176 q15 12 30 0 t30 0 t30 0 t32 0 M260 218 q15 12 30 0 t30 0 t30 0 t32 0"
-            ></path>
-            <path fill="#dfe5e7" d="M376 0 H520 V260 H376 L384 200 L374 140 L386 70Z"></path>
-            <path fill="#f6f8f8" d="M440 0 h14 v260 h-14Z M376 118 h144 v12 H378Z"></path>
-            <path fill="#2f6c86" d="M510 0 H640 V260 H512 L520 190 L508 120 L518 60Z"></path>
-            <rect y="260" width="640" height="60" fill="#16222b"></rect>
-            <g fill="#ffffff" font-size="22" font-weight="700" text-anchor="middle">
-              <text x="65" y="298">Framing</text>
-              <text x="192" y="298">Wiring</text>
-              <text x="320" y="298">Insulation</text>
-              <text x="448" y="298">Drywall</text>
-              <text x="575" y="298">Paint</text>
-            </g>
-          </svg>
-          <div
-            style="
-              padding: 48px clamp(24px, 5vw, 64px) 60px;
-              display: flex;
-              flex-direction: column;
-              align-items: flex-start;
-              gap: 18px;
-              flex: 1;
-            "
-          >
-            <h2 class="h" style="margin: 0; font-size: clamp(32px, 4vw, 48px)">The school</h2>
-            <p style="margin: 0; max-width: 520px; font-size: 18px">
-              Everyway objay ashay anway orderway. Etgay itway ongwray andway ouyay oday ethay orkway icetway.
-              JP eachestay ethay olewhay athpay, omfray irstfay icenselay otay irstfay evelopmentday, ithway
-              oneway-onway-oneway entorshipmay orfay eoplepay owhay areway eadyray orfay itway.
-            </p>
-            <a class="btn" href="#contact" style="background: #ffffff; color: #16222b; margin-top: auto"
-              >Join the school waitlist</a
-            >
-          </div>
-        </section>
-        <section
-          id="services"
-          style="background: #16222b; color: #ffffff; display: flex; flex-direction: column"
-        >
-          <svg
-            role="img"
-            aria-label="A house cut open to show heating and air, electrical, plumbing and a sealed crawl space"
-            viewBox="0 0 640 320"
-            preserveAspectRatio="xMidYMid slice"
-            class="art"
-            style="width: 100%; display: block"
-          >
-            <rect width="640" height="320" fill="#b5d9e6"></rect>
-            <rect y="222" width="640" height="98" fill="#6d5442"></rect>
-            <rect y="222" width="640" height="8" fill="#f6f8f8"></rect>
-            <path fill="#16222b" d="M176 118 L320 28 L464 118 L452 130 L320 48 L188 130Z"></path>
-            <path fill="#f6f8f8" d="M204 120 L320 48 L436 120 V222 H204Z"></path>
-            <path fill="#dbe5e9" d="M204 120 H436 V128 H204Z M316 128 H324 V222 H316Z"></path>
-            <rect x="204" y="222" width="232" height="50" fill="#ffffff"></rect>
-            <path
-              fill="none"
-              stroke="#c3d0d6"
-              stroke-width="2"
-              d="M262 222 V272 M320 222 V272 M378 222 V272"
-            ></path>
-            <rect x="196" y="216" width="248" height="10" fill="#16222b"></rect>
-            <path fill="none" stroke="#7f939d" stroke-width="13" d="M150 246 H284 V214"></path>
-            <rect x="116" y="178" width="52" height="46" rx="4" fill="#44565f"></rect>
-            <circle cx="142" cy="201" r="15" fill="#b5d9e6"></circle>
-            <path stroke="#44565f" stroke-width="4" d="M142 188 V214 M129 201 H155"></path>
-            <rect x="404" y="142" width="20" height="30" rx="2" fill="#b02a1a"></rect>
-            <path fill="none" stroke="#b02a1a" stroke-width="3" d="M414 142 V112 H262 V136"></path>
-            <circle cx="262" cy="142" r="8" fill="#b02a1a"></circle>
-            <path fill="none" stroke="#2f6c86" stroke-width="6" d="M470 256 H362 V196"></path>
-            <path fill="#2f6c86" d="M340 186 H392 L386 210 H346Z"></path>
-            <path fill="none" stroke="#16222b" stroke-width="2" d="M428 156 H474"></path>
-            <g fill="#16222b" font-size="22" font-weight="700">
-              <text x="24" y="162">Heating and air</text>
-              <text x="480" y="163">Electrical</text>
-            </g>
-            <g fill="#ffffff" font-size="22" font-weight="700">
-              <text x="480" y="263">Plumbing</text>
-              <text x="320" y="302" text-anchor="middle">Encapsulated crawl space</text>
-            </g>
-          </svg>
-          <div
-            style="
-              padding: 48px clamp(24px, 5vw, 64px) 60px;
-              display: flex;
-              flex-direction: column;
-              align-items: flex-start;
-              gap: 18px;
-              flex: 1;
-            "
-          >
-            <h2 class="h" style="margin: 0; font-size: clamp(32px, 4vw, 48px)">Home services</h2>
-            <p style="margin: 0; max-width: 520px; font-size: 18px">
-              Owhay etterbay otay ixfay away ousehay anthay omeonesay owhay ashay uiltbay everyway ystemsay
-              inway oneway? Eway areway artingstay ithway awlcray acespay encapsulationway, enthay eatinghay
-              andway airway, umbingplay andway electricalway.
-            </p>
-            <a class="btn" href="#contact" style="background: #ffffff; color: #16222b; margin-top: auto"
-              >Join the services waitlist</a
-            >
-          </div>
-        </section>
-      </div>
-
-      <section
-        id="homes"
-        style="
-          padding: 92px max(24px, calc((100% - 1160px) / 2));
-          display: flex;
-          flex-direction: column;
-          gap: 32px;
-        "
-      >
-        <h2 class="h" style="margin: 0; font-size: clamp(32px, 4vw, 48px)">Homes we have finished</h2>
-        <div class="homes">
-          <div
-            class="photo"
-            style="
-              width: 100%;
-              height: 100%;
-              grid-column: span 2;
-              grid-row: span 2;
-              box-sizing: border-box;
-              display: flex;
-              align-items: center;
-              justify-content: center;
-              text-align: center;
-              padding: 20px;
-              background: #b9cdd6;
-              color: #2b3f4a;
-              font-size: 15px;
-              font-weight: 600;
-            "
-          >
-            <span>Photo: best finished home, front</span
-            ><img src="images/home-front.jpg" alt="Front of a finished home" onerror="this.remove()" />
-          </div>
-          <div
-            class="photo"
-            style="
-              width: 100%;
-              height: 100%;
-              box-sizing: border-box;
-              display: flex;
-              align-items: center;
-              justify-content: center;
-              text-align: center;
-              padding: 20px;
-              background: #cbd9df;
-              color: #2b3f4a;
-              font-size: 15px;
-              font-weight: 600;
-            "
-          >
-            <span>Photo: kitchen</span
-            ><img src="images/kitchen.jpg" alt="A finished kitchen" onerror="this.remove()" />
-          </div>
-          <div
-            class="photo"
-            style="
-              width: 100%;
-              height: 100%;
-              box-sizing: border-box;
-              display: flex;
-              align-items: center;
-              justify-content: center;
-              text-align: center;
-              padding: 20px;
-              background: #d8e3e8;
-              color: #2b3f4a;
-              font-size: 15px;
-              font-weight: 600;
-            "
-          >
-            <span>Photo: living room</span
-            ><img src="images/living-room.jpg" alt="A finished living room" onerror="this.remove()" />
-          </div>
-          <div
-            class="photo"
-            style="
-              width: 100%;
-              height: 100%;
-              box-sizing: border-box;
-              display: flex;
-              align-items: center;
-              justify-content: center;
-              text-align: center;
-              padding: 20px;
-              background: #d8e3e8;
-              color: #2b3f4a;
-              font-size: 15px;
-              font-weight: 600;
-            "
-          >
-            <span>Photo: before the remodel</span
-            ><img src="images/remodel-before.jpg" alt="A home before the remodel" onerror="this.remove()" />
-          </div>
-          <div
-            class="photo"
-            style="
-              width: 100%;
-              height: 100%;
-              box-sizing: border-box;
-              display: flex;
-              align-items: center;
-              justify-content: center;
-              text-align: center;
-              padding: 20px;
-              background: #b9cdd6;
-              color: #2b3f4a;
-              font-size: 15px;
-              font-weight: 600;
-            "
-          >
-            <span>Photo: after the remodel</span
-            ><img
-              src="images/remodel-after.jpg"
-              alt="The same home after the remodel"
-              onerror="this.remove()"
-            />
+                <span>Photo: before the remodel</span
+                ><img
+                  src="images/remodel-before.jpg"
+                  alt="A home before the remodel"
+                  onerror="this.remove()"
+                />
+              </div>
+            </div>
+            <span class="plumb" aria-hidden="true"></span>
+            <div>
+              <div
+                class="photo"
+                style="
+                  width: 100%;
+                  height: 100%;
+                  box-sizing: border-box;
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                  text-align: center;
+                  padding: 20px;
+                  background: var(--tint1);
+                  color: #22363f;
+                  font-size: 15px;
+                  font-weight: 600;
+                "
+              >
+                <span>Photo: after the remodel</span
+                ><img
+                  src="images/remodel-after.jpg"
+                  alt="The same home after the remodel"
+                  onerror="this.remove()"
+                />
+              </div>
+            </div>
           </div>
         </div>
       </section>
 
-      <section
-        id="reviews"
-        style="
-          background: #b5d9e6;
-          padding: 92px max(24px, calc((100% - 1160px) / 2));
-          padding-top: 72px;
-          padding-bottom: 0;
-          overflow: hidden;
-        "
-      >
+      <section class="rev" id="reviews">
+        <img class="ridges" src="images/ridges.svg" alt="" />
         <div class="two">
-          <div
-            style="
-              display: flex;
-              flex-direction: column;
-              align-items: flex-start;
-              gap: 20px;
-              padding-bottom: 72px;
-            "
-          >
-            <h2 class="h" style="margin: 0; font-size: clamp(32px, 4vw, 48px)">
-              Read the reviews on Google, not on our word
-            </h2>
-            <p style="margin: 0; font-size: 19px; max-width: 500px">
+          <div>
+            <h2 class="h h2">Read the reviews on Google, not on our word</h2>
+            <p class="p">
               Anyoneway ancay ypetay away icenay otequay onway eirthay ownway ebsiteway. Isthay onephay
               owsshay ourway actualway Ooglegay istinglay, andway oneway aptay akestay ouyay otay itway.
             </p>
-            <a class="btn" href="#reviews" style="background: #16222b; color: #ffffff"
-              >Open our Google listing</a
-            >
+            <a class="btn ink" href="#reviews">Open our Google listing</a>
           </div>
-          <div
-            style="
-              justify-self: center;
-              align-self: end;
-              margin: 0 auto;
-              width: 320px;
-              max-width: 100%;
-              height: 580px;
-              box-sizing: border-box;
-              padding: 12px 12px 0;
-              background: #16222b;
-              border-radius: 52px 52px 0 0;
-              box-shadow: inset 0 0 0 2px #44565f;
-            "
-          >
-            <div
-              style="
-                position: relative;
-                height: 100%;
-                background: #ffffff;
-                border-radius: 40px 40px 0 0;
-                overflow: hidden;
-                display: flex;
-                flex-direction: column;
-              "
-            >
-              <div
-                style="
-                  position: absolute;
-                  top: 12px;
-                  left: 50%;
-                  width: 92px;
-                  height: 26px;
-                  margin-left: -46px;
-                  border-radius: 13px;
-                  background: #16222b;
-                  z-index: 2;
-                "
-              ></div>
-              <div style="flex: none; width: 100%; height: 190px; position: relative; z-index: 1">
+          <div class="phone">
+            <div class="screen">
+              <div style="flex: none; height: 190px; position: relative; z-index: 1">
                 <div
                   class="photo"
                   style="
@@ -1500,8 +913,8 @@
                     justify-content: center;
                     text-align: center;
                     padding: 20px;
-                    background: #cbd9df;
-                    color: #2b3f4a;
+                    background: var(--tint1);
+                    color: #22363f;
                     font-size: 15px;
                     font-weight: 600;
                   "
@@ -1514,213 +927,50 @@
                   />
                 </div>
               </div>
-              <div
-                style="
-                  flex: none;
-                  position: relative;
-                  z-index: 1;
-                  background: #ffffff;
-                  padding: 16px 18px;
-                  border-bottom: 1px solid #cfdadf;
-                "
-              >
-                <strong style="display: block; font-size: 20px">Husky Builders</strong
-                ><span style="font-size: 14px; color: #44565f"
-                  >Omehay uilderbay inway Outhsay Arolinacay andway Orthnay Arolinacay</span
-                ><span style="display: block; font-size: 14px; font-weight: 700; margin-top: 4px"
-                  >[RATING] from [NUMBER] reviews</span
-                >
+              <div class="list">
+                <strong>Husky Builders</strong>Omehay uilderbay inway Outhsay Arolinacay andway Orthnay
+                Arolinacay<b>[RATING] from [NUMBER] reviews</b>
               </div>
               <div class="roll" aria-label="Placeholder for real Google reviews">
-                <div
-                  style="
-                    box-sizing: border-box;
-                    height: 128px;
-                    padding: 16px 18px;
-                    border-bottom: 1px solid #e3eaed;
-                    display: flex;
-                    flex-direction: column;
-                    gap: 9px;
-                  "
-                >
-                  <span
-                    style="display: flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 600"
-                    ><span style="width: 30px; height: 30px; border-radius: 50%; background: #b5d9e6"></span
-                    >Real Google review 1</span
-                  ><span style="height: 9px; border-radius: 5px; background: #dbe5e9"></span
-                  ><span style="height: 9px; border-radius: 5px; background: #dbe5e9; width: 88%"></span
-                  ><span style="height: 9px; border-radius: 5px; background: #dbe5e9; width: 54%"></span>
+                <div class="review">
+                  <b><i style="background: #a9c8d5"></i><span>Real Google review 1</span></b
+                  ><span></span><span style="width: 88%"></span><span style="width: 54%"></span>
                 </div>
-                <div
-                  style="
-                    box-sizing: border-box;
-                    height: 128px;
-                    padding: 16px 18px;
-                    border-bottom: 1px solid #e3eaed;
-                    display: flex;
-                    flex-direction: column;
-                    gap: 9px;
-                  "
-                >
-                  <span
-                    style="display: flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 600"
-                    ><span style="width: 30px; height: 30px; border-radius: 50%; background: #e3b7b0"></span
-                    >Real Google review 2</span
-                  ><span style="height: 9px; border-radius: 5px; background: #dbe5e9"></span
-                  ><span style="height: 9px; border-radius: 5px; background: #dbe5e9; width: 88%"></span
-                  ><span style="height: 9px; border-radius: 5px; background: #dbe5e9; width: 72%"></span>
+                <div class="review">
+                  <b><i style="background: #d9b3ab"></i><span>Real Google review 2</span></b
+                  ><span></span><span style="width: 88%"></span><span style="width: 72%"></span>
                 </div>
-                <div
-                  style="
-                    box-sizing: border-box;
-                    height: 128px;
-                    padding: 16px 18px;
-                    border-bottom: 1px solid #e3eaed;
-                    display: flex;
-                    flex-direction: column;
-                    gap: 9px;
-                  "
-                >
-                  <span
-                    style="display: flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 600"
-                    ><span style="width: 30px; height: 30px; border-radius: 50%; background: #cbd9df"></span
-                    >Real Google review 3</span
-                  ><span style="height: 9px; border-radius: 5px; background: #dbe5e9"></span
-                  ><span style="height: 9px; border-radius: 5px; background: #dbe5e9; width: 88%"></span
-                  ><span style="height: 9px; border-radius: 5px; background: #dbe5e9; width: 40%"></span>
+                <div class="review">
+                  <b><i style="background: #c3d3da"></i><span>Real Google review 3</span></b
+                  ><span></span><span style="width: 88%"></span><span style="width: 40%"></span>
                 </div>
-                <div
-                  style="
-                    box-sizing: border-box;
-                    height: 128px;
-                    padding: 16px 18px;
-                    border-bottom: 1px solid #e3eaed;
-                    display: flex;
-                    flex-direction: column;
-                    gap: 9px;
-                  "
-                >
-                  <span
-                    style="display: flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 600"
-                    ><span style="width: 30px; height: 30px; border-radius: 50%; background: #b5d9e6"></span
-                    >Real Google review 4</span
-                  ><span style="height: 9px; border-radius: 5px; background: #dbe5e9"></span
-                  ><span style="height: 9px; border-radius: 5px; background: #dbe5e9; width: 88%"></span
-                  ><span style="height: 9px; border-radius: 5px; background: #dbe5e9; width: 63%"></span>
+                <div class="review">
+                  <b><i style="background: #a9c8d5"></i><span>Real Google review 4</span></b
+                  ><span></span><span style="width: 88%"></span><span style="width: 63%"></span>
                 </div>
-                <div
-                  style="
-                    box-sizing: border-box;
-                    height: 128px;
-                    padding: 16px 18px;
-                    border-bottom: 1px solid #e3eaed;
-                    display: flex;
-                    flex-direction: column;
-                    gap: 9px;
-                  "
-                >
-                  <span
-                    style="display: flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 600"
-                    ><span style="width: 30px; height: 30px; border-radius: 50%; background: #e3b7b0"></span
-                    >Real Google review 5</span
-                  ><span style="height: 9px; border-radius: 5px; background: #dbe5e9"></span
-                  ><span style="height: 9px; border-radius: 5px; background: #dbe5e9; width: 88%"></span
-                  ><span style="height: 9px; border-radius: 5px; background: #dbe5e9; width: 48%"></span>
+                <div class="review">
+                  <b><i style="background: #d9b3ab"></i><span>Real Google review 5</span></b
+                  ><span></span><span style="width: 88%"></span><span style="width: 48%"></span>
                 </div>
-                <div
-                  style="
-                    box-sizing: border-box;
-                    height: 128px;
-                    padding: 16px 18px;
-                    border-bottom: 1px solid #e3eaed;
-                    display: flex;
-                    flex-direction: column;
-                    gap: 9px;
-                  "
-                >
-                  <span
-                    style="display: flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 600"
-                    ><span style="width: 30px; height: 30px; border-radius: 50%; background: #b5d9e6"></span
-                    >Real Google review 1</span
-                  ><span style="height: 9px; border-radius: 5px; background: #dbe5e9"></span
-                  ><span style="height: 9px; border-radius: 5px; background: #dbe5e9; width: 88%"></span
-                  ><span style="height: 9px; border-radius: 5px; background: #dbe5e9; width: 54%"></span>
+                <div class="review">
+                  <b><i style="background: #a9c8d5"></i><span>Real Google review 1</span></b
+                  ><span></span><span style="width: 88%"></span><span style="width: 54%"></span>
                 </div>
-                <div
-                  style="
-                    box-sizing: border-box;
-                    height: 128px;
-                    padding: 16px 18px;
-                    border-bottom: 1px solid #e3eaed;
-                    display: flex;
-                    flex-direction: column;
-                    gap: 9px;
-                  "
-                >
-                  <span
-                    style="display: flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 600"
-                    ><span style="width: 30px; height: 30px; border-radius: 50%; background: #e3b7b0"></span
-                    >Real Google review 2</span
-                  ><span style="height: 9px; border-radius: 5px; background: #dbe5e9"></span
-                  ><span style="height: 9px; border-radius: 5px; background: #dbe5e9; width: 88%"></span
-                  ><span style="height: 9px; border-radius: 5px; background: #dbe5e9; width: 72%"></span>
+                <div class="review">
+                  <b><i style="background: #d9b3ab"></i><span>Real Google review 2</span></b
+                  ><span></span><span style="width: 88%"></span><span style="width: 72%"></span>
                 </div>
-                <div
-                  style="
-                    box-sizing: border-box;
-                    height: 128px;
-                    padding: 16px 18px;
-                    border-bottom: 1px solid #e3eaed;
-                    display: flex;
-                    flex-direction: column;
-                    gap: 9px;
-                  "
-                >
-                  <span
-                    style="display: flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 600"
-                    ><span style="width: 30px; height: 30px; border-radius: 50%; background: #cbd9df"></span
-                    >Real Google review 3</span
-                  ><span style="height: 9px; border-radius: 5px; background: #dbe5e9"></span
-                  ><span style="height: 9px; border-radius: 5px; background: #dbe5e9; width: 88%"></span
-                  ><span style="height: 9px; border-radius: 5px; background: #dbe5e9; width: 40%"></span>
+                <div class="review">
+                  <b><i style="background: #c3d3da"></i><span>Real Google review 3</span></b
+                  ><span></span><span style="width: 88%"></span><span style="width: 40%"></span>
                 </div>
-                <div
-                  style="
-                    box-sizing: border-box;
-                    height: 128px;
-                    padding: 16px 18px;
-                    border-bottom: 1px solid #e3eaed;
-                    display: flex;
-                    flex-direction: column;
-                    gap: 9px;
-                  "
-                >
-                  <span
-                    style="display: flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 600"
-                    ><span style="width: 30px; height: 30px; border-radius: 50%; background: #b5d9e6"></span
-                    >Real Google review 4</span
-                  ><span style="height: 9px; border-radius: 5px; background: #dbe5e9"></span
-                  ><span style="height: 9px; border-radius: 5px; background: #dbe5e9; width: 88%"></span
-                  ><span style="height: 9px; border-radius: 5px; background: #dbe5e9; width: 63%"></span>
+                <div class="review">
+                  <b><i style="background: #a9c8d5"></i><span>Real Google review 4</span></b
+                  ><span></span><span style="width: 88%"></span><span style="width: 63%"></span>
                 </div>
-                <div
-                  style="
-                    box-sizing: border-box;
-                    height: 128px;
-                    padding: 16px 18px;
-                    border-bottom: 1px solid #e3eaed;
-                    display: flex;
-                    flex-direction: column;
-                    gap: 9px;
-                  "
-                >
-                  <span
-                    style="display: flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 600"
-                    ><span style="width: 30px; height: 30px; border-radius: 50%; background: #e3b7b0"></span
-                    >Real Google review 5</span
-                  ><span style="height: 9px; border-radius: 5px; background: #dbe5e9"></span
-                  ><span style="height: 9px; border-radius: 5px; background: #dbe5e9; width: 88%"></span
-                  ><span style="height: 9px; border-radius: 5px; background: #dbe5e9; width: 48%"></span>
+                <div class="review">
+                  <b><i style="background: #d9b3ab"></i><span>Real Google review 5</span></b
+                  ><span></span><span style="width: 88%"></span><span style="width: 48%"></span>
                 </div>
               </div>
             </div>
@@ -1728,12 +978,9 @@
         </div>
       </section>
 
-      <section
-        id="story"
-        style="background: #16222b; color: #ffffff; padding: 92px max(24px, calc((100% - 1160px) / 2))"
-      >
+      <section class="story dk" id="story">
         <div class="two">
-          <div style="position: relative">
+          <div class="portrait">
             <div
               class="photo"
               style="
@@ -1745,7 +992,7 @@
                 justify-content: center;
                 text-align: center;
                 padding: 20px;
-                background: #3a5462;
+                background: var(--tint3);
                 color: #ffffff;
                 font-size: 15px;
                 font-weight: 600;
@@ -1755,38 +1002,38 @@
               ><img src="images/crew.jpg" alt="JP, the crew and the huskies" onerror="this.remove()" />
             </div>
           </div>
-          <div style="display: flex; flex-direction: column; gap: 28px">
-            <h2 class="h" style="margin: 0; font-size: clamp(32px, 4vw, 48px)">Why the name is Husky</h2>
-            <p style="margin: 0; font-size: 19px">
+          <div>
+            <h2 class="h h2">Why the name is Husky</h2>
+            <p class="p">
               Uskieshay ereway edbray otay unray andway orkway inway ethay orstway onditionscay erethay
               areway. Eythay oday itway inway away ackpay, erewhay everyoneway ashay away oleray. JP ashay
               eethray ofway emthay, andway uiltbay ethay ompanycay ethay amesay ayway.
             </p>
-            <dl style="margin: 0; display: flex; flex-direction: column">
-              <div style="border-top: 1px solid #3a5462; padding: 18px 0">
-                <dt style="font-weight: 700; font-size: 19px">It started with a $2,500 lot</dt>
-                <dd style="margin: 4px 0 0; color: #dbe5e9">
+            <dl>
+              <div>
+                <dt>It started with a $2,500 lot</dt>
+                <dd>
                   JP oughtbay itway atway away axtay auctionway andway oldsay itway orfay $7,500 away eekway
                   aterlay.
                 </dd>
               </div>
-              <div style="border-top: 1px solid #3a5462; padding: 18px 0">
-                <dt style="font-weight: 700; font-size: 19px">Then came the free labor</dt>
-                <dd style="margin: 4px 0 0; color: #dbe5e9">
+              <div>
+                <dt>Then came the free labor</dt>
+                <dd>
                   JP iredhay ewscray onway oneway onditioncay: atthay eythay etlay JP orkway ethay olewhay
                   objay esidebay emthay, unpaidway, otay earnlay everyway epstay.
                 </dd>
               </div>
-              <div style="border-top: 1px solid #3a5462; padding: 18px 0">
-                <dt style="font-weight: 700; font-size: 19px">The state board said yes</dt>
-                <dd style="margin: 4px 0 0; color: #dbe5e9">
+              <div>
+                <dt>The state board said yes</dt>
+                <dd>
                   Enwhay otherway uildersbay ouldway otnay ignsay offway, JP entway otay Olumbiacay andway
                   ademay ethay asecay inway ersonpay. Ethay answerway asway otay ogay aketay ethay esttay.
                 </dd>
               </div>
-              <div style="border-top: 1px solid #3a5462; padding: 18px 0 0">
-                <dt style="font-weight: 700; font-size: 19px">Now everyone eats</dt>
-                <dd style="margin: 4px 0 0; color: #dbe5e9">
+              <div>
+                <dt>Now everyone eats</dt>
+                <dd>
                   Omfray ethay irstfay adetray otay ethay astlay, everyway ersonpay onway away objay isway
                   artpay ofway uttingpay innerday onway omebody'ssay abletay.
                 </dd>
@@ -1796,43 +1043,24 @@
         </div>
       </section>
 
-      <section
-        id="contact"
-        style="
-          background: var(--accent);
-          color: #ffffff;
-          padding: 92px max(24px, calc((100% - 1160px) / 2));
-          display: flex;
-          flex-direction: column;
-          gap: 56px;
-        "
-      >
-        <div class="two" style="align-items: end">
-          <h2 class="h" style="margin: 0; font-size: clamp(32px, 4vw, 48px)">
-            Got land, or close to it? Let's talk.
-          </h2>
-          <div style="display: flex; flex-direction: column; gap: 14px; font-size: 19px">
-            <p style="margin: 0">
+      <section class="end" id="contact">
+        <img
+          class="lotpic"
+          src="images/empty-lot.webp"
+          alt="An empty lot at dawn, staked and strung, with a red survey flag and a husky waiting"
+        />
+        <div class="talk2">
+          <h2 class="h h2">Got land, or close to it? Let's talk.</h2>
+          <div class="card">
+            <p class="p">
               Allcay, exttay orway eavelay away oicevay essagemay. Elltay usway erewhay ethay andlay isway
               andway atwhay ouyay antway onway itway.
             </p>
-            <p class="h" style="margin: 0; font-size: 28px">[PHONE NUMBER]</p>
-            <p style="margin: 0; font-weight: 700">[EMAIL ADDRESS]</p>
+            <b>[PHONE NUMBER]</b><b>[EMAIL ADDRESS]</b>
           </div>
         </div>
-        <footer
-          style="
-            border-top: 1px solid rgba(255, 255, 255, 0.5);
-            padding-top: 26px;
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: space-between;
-            align-items: center;
-            gap: 16px 32px;
-            font-size: 16px;
-          "
-        >
-          <span style="display: flex; align-items: center; gap: 12px; font-weight: 700"
+        <footer class="base2">
+          <span class="logo"
             ><svg
               aria-hidden="true"
               viewBox="0 0 120 120"
@@ -1845,44 +1073,41 @@
                 d="M60 30 C53 28 47 28 42 30 L30 5 C20 16 15 32 16 48 C12 58 10 68 12 77 L20 79 L18 89 L28 89 L30 99 L40 99 C46 109 52 114 60 115 C68 114 74 109 80 99 L90 99 L92 89 L102 89 L100 79 L108 77 C110 68 108 58 104 48 C105 32 100 16 90 5 L78 30 C73 28 67 28 60 30Z"
               ></path>
               <g>
-                <path fill="var(--accent)" d="M31 15 L39 32 C33 36 28 41 24 47 C22 35 25 24 31 15Z"></path>
+                <path fill="var(--ink)" d="M31 15 L39 32 C33 36 28 41 24 47 C22 35 25 24 31 15Z"></path>
                 <path
-                  fill="var(--accent)"
+                  fill="var(--ink)"
                   d="M58 33 C46 31 33 38 26 50 C22 57 20 64 20 71 C27 66 33 66 38 70 C45 73 50 76 53 84 C55 75 57 66 58 56Z"
                 ></path>
                 <path fill="#ffffff" d="M36 54 C37 46 45 43 50 49 C50 54 43 56 36 54Z"></path>
-                <path fill="#b5d9e6" d="M33 63 C38 57 46 58 50 65 C45 69 38 68 33 63Z"></path>
-                <circle cx="42.5" cy="63" r="2.6" fill="#16222b"></circle>
+                <path fill="#b9d9e5" d="M33 63 C38 57 46 58 50 65 C45 69 38 68 33 63Z"></path>
+                <circle cx="42.5" cy="63" r="2.6" fill="#0c1d26"></circle>
               </g>
               <g transform="translate(120 0) scale(-1 1)">
-                <path fill="var(--accent)" d="M31 15 L39 32 C33 36 28 41 24 47 C22 35 25 24 31 15Z"></path>
+                <path fill="var(--ink)" d="M31 15 L39 32 C33 36 28 41 24 47 C22 35 25 24 31 15Z"></path>
                 <path
-                  fill="var(--accent)"
+                  fill="var(--ink)"
                   d="M58 33 C46 31 33 38 26 50 C22 57 20 64 20 71 C27 66 33 66 38 70 C45 73 50 76 53 84 C55 75 57 66 58 56Z"
                 ></path>
                 <path fill="#ffffff" d="M36 54 C37 46 45 43 50 49 C50 54 43 56 36 54Z"></path>
-                <path fill="#b5d9e6" d="M33 63 C38 57 46 58 50 65 C45 69 38 68 33 63Z"></path>
-                <circle cx="42.5" cy="63" r="2.6" fill="#16222b"></circle>
+                <path fill="#b9d9e5" d="M33 63 C38 57 46 58 50 65 C45 69 38 68 33 63Z"></path>
+                <circle cx="42.5" cy="63" r="2.6" fill="#0c1d26"></circle>
               </g>
               <path
-                fill="#16222b"
+                fill="#0c1d26"
                 d="M50 86 C54 82 66 82 70 86 C70 92 64 96 60 97 C56 96 50 92 50 86Z"
               ></path>
               <path
                 fill="none"
-                stroke="#16222b"
+                stroke="#0c1d26"
                 stroke-width="2"
                 stroke-linecap="round"
                 d="M60 97 V102 C57 107 51 107 48 103 M60 102 C63 107 69 107 72 103"
               ></path></svg
-            >Husky Builders</span
+            ><span class="h">Husky Builders</span></span
           ><span>Outhsay Arolinacay andway Orthnay Arolinacay</span>
-          <nav aria-label="Footer" style="display: flex; flex-wrap: wrap; gap: 6px 22px">
-            <a href="#land" style="padding: 10px 0">Process</a
-            ><a href="#school" style="padding: 10px 0">School</a
-            ><a href="#services" style="padding: 10px 0">Services</a
-            ><a href="#homes" style="padding: 10px 0">Homes</a
-            ><a href="#story" style="padding: 10px 0">Our story</a>
+          <nav aria-label="Footer">
+            <a href="#land">Process</a><a href="#school">School</a><a href="#services">Services</a
+            ><a href="#homes">Homes</a><a href="#story">Our story</a>
           </nav>
         </footer>
       </section>

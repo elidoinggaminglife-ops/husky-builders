@@ -54,16 +54,18 @@ area.addEventListener("touchend", (e) => {
 
 // "Do you have land?": 1 = still looking, 2 = about to buy, 3 = owns it.
 function showLand(step) {
-  all("[data-land]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.land === step)));
+  all(".pick").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.land === step)));
+  // The answer is drawn as a lot: dotted line, dashed line, then a solid line with a flag.
+  document.querySelector(".lot").dataset.land = step;
   all("[data-answer]").forEach((a) => {
     a.hidden = a.dataset.answer !== step;
   });
   all("[data-step]").forEach((s) => {
     s.dataset.on = s.dataset.step === step ? "yes" : "no";
   });
-  document.querySelector(".sled").style.setProperty("--step", step);
+  document.querySelector(".track").style.setProperty("--step", step);
 }
-all("[data-land]").forEach((b) => b.addEventListener("click", () => showLand(b.dataset.land)));
+all(".pick").forEach((b) => b.addEventListener("click", () => showLand(b.dataset.land)));
 
 showPage(0);
 showLand("2");
