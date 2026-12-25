@@ -26,6 +26,7 @@ Put a photo in the `images` folder with the exact name below. It replaces the gr
 
 ## Before launch
 
+- [ ] Replace the Pig Latin placeholder text in `index.html` with the client's real wording
 - [ ] Fill in everything in `[BRACKETS]` in `index.html`: phone, email, preconstruction price, Google rating and review count
 - [ ] Replace the placeholder reviews with the real Google listing, and link the "Open our Google listing" button to it
 - [ ] Replace the drawn husky with the real logo

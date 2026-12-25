@@ -338,7 +338,7 @@ button {
 }
 @container (max-width:860px) {
   .stage {
-    height: 840px;
+    height: 904px;
     margin: 0 0 52px;
   }
   .lead {
